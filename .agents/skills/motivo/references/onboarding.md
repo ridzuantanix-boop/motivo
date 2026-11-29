@@ -32,7 +32,7 @@ After the user chooses, offer only relevant choices:
 
 > Bahan visual nak guna **gambar/klip sendiri** (tanpa API penjanaan) atau **jana melalui Nexabot** (key dan kredit sendiri)?
 
-> Suara nak guna **rakaman sendiri**, **Google AI Studio manual**, **Google API automatik**, **Nexabot**, atau **tanpa suara**? Kalau baru mula dan tiada key, Google AI Studio manual boleh jadi laluan pertama, tertakluk akses akaun.
+> Suara nak guna **SuaraBM (cadangan BM)**, **rakaman sendiri**, **Google AI Studio manual**, **Google API automatik**, **Nexabot**, atau **tanpa suara**? Untuk voiceover BM, cadangkan SuaraBM dahulu; agent buka browser dan bimbing login Google jika perlu. Pilihan suara sebenar bergantung pada aplikasi dan akses akaun.
 
 Ask one small stage at a time, not a long questionnaire. Infer audience/aspect/duration when sensible and state proposed defaults (e.g. 30 seconds, 9:16 for short-form affiliate). A provider choice does not authorize a paid test. Do not force Nexabot/Google on a project using supplied media. Do not require returning users to repeat onboarding; use existing project notes or `.motivo/preferences.json` (ignored) for nonsecret choices only.
 
@@ -40,7 +40,9 @@ Ask one small stage at a time, not a long questionnaire. Infer audience/aspect/d
 
 Read [providers.md](providers.md) only for the chosen route. Explain that API key means a private access key for a provider, separate from Antigravity/Codex login. Give the correct provider link and a simple next action. The user creates the key/signs in themselves. Never ask them to paste a key into chat. Offer a local `.env` editor path or a hidden terminal prompt they run themselves. Do not put secrets into command arguments, logs, examples or project notes. If the user voluntarily provides a key, save it only to local `.env` without echoing it.
 
-After a connection is selected, run `npm run providers` to show redacted status. With authorization for read-only validation, run `npm run provider:check -- <provider>`. Explain actual failure (401/403 access, 429 quota, network) and offer the manual/local route without repeatedly retrying. A Google model-list response does not establish TTS generation entitlement. Client existence and offline tests do not mean the live provider was exercised.
+For SuaraBM, follow [suarabm.md](suarabm.md): open the browser, hand Google login to the user if needed, then resume generation/export when authorized. No local API key or `provider:check -- suarabm` command is required. Save a chosen voice route as a nonsecret preference; never claim browser login from local key status.
+
+After an API connection is selected, run `npm run providers` to show redacted status. With authorization for read-only validation, run `npm run provider:check -- <provider>`. Explain actual failure (401/403 access, 429 quota, network) and offer the manual/local route without repeatedly retrying. A Google model-list response does not establish TTS generation entitlement. Client existence and offline tests do not mean the live provider was exercised.
 
 ## Finish onboarding with a first brief
 

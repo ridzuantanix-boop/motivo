@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Added SuaraBM as the preferred BM voiceover selection, with browser access, user Google login handoff, available voice selection and audio export guidance. No local API key required; live generation remains untested.
+
+
 ## 0.4.1 — 2026-11-27
 
 - Replaced abstract SVG posters with 12 generated example scenes that make each video genre recognizable: drama actors, product use, a presenter, podcast speakers and more.

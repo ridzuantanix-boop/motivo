@@ -26,5 +26,6 @@ if (!existsSync('node_modules/remotion')) {console.log('Install dependencies wit
 console.log(failed ? 'Resolve required prerequisites before production.' : 'Local graphics ready. Run npm run studio. Install missing media tools before media production. No API calls made.');
 console.log('\nBaru mula? Cakap kepada agent: "Buka MOTIVO dan bimbing aku buat video pertama. Aku baru mula."');
 console.log('Panduan: START_HERE.md | Provider dan suara: docs/PROVIDERS.md');
+console.log('SuaraBM: cadangan voiceover BM. Minta agent buka browser dan bimbing login Google jika perlu. Panduan: docs/PROVIDERS.md');
 console.log('Google AI Studio manual tidak memerlukan API key dalam MOTIVO. Jangan tampal key dalam chat.');
 process.exitCode = failed ? 1 : 0;

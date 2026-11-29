@@ -19,6 +19,7 @@ def status() -> None:
     for provider, name in KEYS.items():
         label = 'key tersedia; belum disahkan' if usable_key(setting(name)) else 'belum disambung; pilihan sahaja'
         print(f'{provider}: {label}')
+    print('SuaraBM: pilihan voiceover BM melalui browser; login Google jika diminta, tiada key tempatan. Panduan: docs/PROVIDERS.md')
     print('Tanpa API: guna gambar, klip dan rakaman sendiri. TTS manual: https://aistudio.google.com/generate-speech')
     print('Seterusnya, cakap kepada agent: Bimbing aku buat video pertama dengan MOTIVO.')
 

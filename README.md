@@ -115,6 +115,7 @@ The live-action guide covers continuity, anatomy, physics, product fidelity, spe
 | Route | Key in MOTIVO | How it works |
 |---|---|---|
 | Your recording | None | Give the audio file to your agent |
+| [SuaraBM](https://aistudio.google.com/apps/6f395941-9fa4-42ea-bc5b-bb90fe0de6c7?showPreview=true) — preferred BM voiceover | None locally | Agent opens app; user signs in to Google if needed, then agent assists with available voices and audio export |
 | Google AI Studio manual | None | Agent prepares the script; you generate/download audio in the speech playground |
 | Google API narration | Your Gemini API key | Optional Python REST client; dry run by default, explicit generation only |
 | Nexabot | Your Nexabot API key | Provider-specific assets/narration; retain original host audio for lip-sync |

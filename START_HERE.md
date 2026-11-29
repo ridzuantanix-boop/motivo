@@ -21,6 +21,7 @@ Klik [galeri contoh adegan](docs/STYLE_GALLERY.md): drama ada watak berlakon, re
 | Drama pendek | “Bantu buat sketsa komedi dua watak, 45 saat. Cadangkan skrip dan laluan produksi dulu.” |
 | Senarai pilihan | “Tunjukkan semua jenis video yang MOTIVO boleh bantu buat, termasuk bahan yang diperlukan.” |
 | Sambung Nexabot | “Bimbing aku sambung Nexabot. Tunjuk tempat isi key secara tempatan.” |
+| SuaraBM (cadangan BM) | “Guna SuaraBM untuk voiceover. Buka browser dan bimbing aku login jika perlu.” |
 | Suara Google tanpa API | “Sediakan skrip dan bimbing aku guna Google AI Studio manual.” |
 | Suara Google automatik | “Bimbing aku sambung Google API untuk narasi. Jangan jana audio dulu.” |
 | Guna bahan sendiri | “Aku nak guna gambar dan rakaman suara sendiri, tanpa API.” |
@@ -28,6 +29,8 @@ Klik [galeri contoh adegan](docs/STYLE_GALLERY.md): drama ada watak berlakon, re
 ## Pilihan suara paling mudah
 
 **Ada rakaman?** Berikan lokasinya kepada agent.
+
+**Nak voiceover BM?** Pilih [SuaraBM](https://aistudio.google.com/apps/6f395941-9fa4-42ea-bc5b-bb90fe0de6c7?showPreview=true). Agent sediakan skrip dan buka browser. Login Google sendiri jika diminta, kemudian agent bantu pilih suara yang tersedia dan eksport audio. Tidak perlu key dalam MOTIVO. Jika browser tidak boleh dikawal, agent beri langkah manual.
 
 **Nak suara AI, belum ada key?** Agent sediakan skrip. Buka [Google AI Studio — Generate speech](https://aistudio.google.com/generate-speech), jana/dengar audio melalui akaun sendiri, kemudian download. Beritahu agent tempat fail disimpan. Cara manual ini tidak memerlukan key Google dalam MOTIVO; akses dan had tertakluk kepada Google.
 

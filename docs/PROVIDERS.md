@@ -5,10 +5,22 @@ Mula dengan [START_HERE](../START_HERE.md) dan minta agent membimbing anda. Anda
 | Laluan | Key dalam MOTIVO | Apa yang pengguna buat |
 |---|---|---|
 | Gambar/klip + suara sendiri | Tiada | Beri fail kepada agent |
+| [SuaraBM](https://aistudio.google.com/apps/6f395941-9fa4-42ea-bc5b-bb90fe0de6c7?showPreview=true) — cadangan BM | Tiada | Agent buka browser; login Google jika diminta, pilih suara dan eksport audio |
 | Google AI Studio manual | Tiada | Jana/download audio dalam browser, beri lokasinya |
 | Google API automatik | `GEMINI_API_KEY` | Simpan key sendiri secara tempatan |
 | Nexabot | `NEXABOT_API_KEY` | Simpan key sendiri; pastikan akses/kredit API |
 | Tanpa suara | Tiada | Nyatakan video sengaja tanpa narasi |
+
+## SuaraBM — pilihan utama voiceover BM
+
+Cakap: **“Guna SuaraBM untuk voiceover. Buka browser dan bimbing aku.”**
+
+1. Agent sediakan skrip dan arahan gaya berasingan, kemudian buka [SuaraBM](https://aistudio.google.com/apps/6f395941-9fa4-42ea-bc5b-bb90fe0de6c7?showPreview=true).
+2. Jika diminta login Google, anda login sendiri dalam browser. Agent sambung selepas akses tersedia.
+3. Pilih suara/gaya yang tersedia, jana apabila penghasilan audio diminta, dengar hasil dan download. Jika agent tidak boleh mengawal browser, ia beri skrip siap untuk anda tampal.
+4. Simpan audio dalam `public/assets/<projek>/` dan beri lokasi kepada agent untuk semakan format, durasi, sebutan dan timing video.
+
+Tidak perlu key SuaraBM dalam `.env`. Akses, kuota dan pilihan suara perlu disemak dalam aplikasi; penjanaan langsung belum diuji. Jika aplikasi tidak dapat dibuka, agent tawarkan pilihan suara lain dahulu.
 
 ## Nexabot
 

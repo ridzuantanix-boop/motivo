@@ -2,7 +2,7 @@
 
 This repository gives a coding agent a video production workflow. It is not a hosted video generator. Read `.agents/skills/motivo/SKILL.md` before creating or editing a video. Read `.agents/rules/video-bm-guidelines.md` for Malay productions. The user's explicit brief takes precedence over defaults.
 
-After install/setup or when a user is new, read `.agents/skills/motivo/references/onboarding.md` and guide them in chat. Do not stop at “installed”: explain visual/voice choices, offer the relevant provider steps, then help form their first brief. Onboarding itself never generates media. Keep API keys out of chat, logs and command arguments; use the local editor or the user's own hidden-input terminal. `START_HERE.md` is the beginner entry point.
+After install/setup or when a user is new, read `.agents/skills/motivo/references/onboarding.md` and guide them in chat. Do not stop at “installed”: explain visual/voice choices, offer the relevant provider steps, then help form their first brief. For BM voiceover offer SuaraBM first unless the user has an existing choice; follow `.agents/skills/motivo/references/suarabm.md` for browser access, Google login handoff and export. Onboarding itself never generates media. Keep API keys out of chat, logs and command arguments; use the local editor or the user's own hidden-input terminal. `START_HERE.md` is the beginner entry point.
 
 Show the video-type menu from onboarding for new users or when asked what MOTIVO can make; use `docs/VIDEO_TYPES.md` for requirements. For an existing brief, skip unnecessary menu questions. Drama and sketches use `.agents/skills/motivo/references/drama.md`; do not confuse narration with on-camera lip-sync.
 

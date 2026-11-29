@@ -44,3 +44,7 @@ python scripts/google_tts.py --text-file projects/<slug>/narration.txt --out pub
 Errors: 400/404 → check current model/voice and request contract; 401/403 → key/project/access; 429 → quota/rate limit. Explain and offer manual AI Studio or the user's recording. Never silently buy credits, rotate accounts or try paid alternatives.
 
 Official references: [speech generation](https://ai.google.dev/gemini-api/docs/speech-generation), [API key guide](https://ai.google.dev/gemini-api/docs/api-key). The REST Interactions single-speaker contract is used by `scripts/google_tts.py`; offline tests cover payload/audio handling, not real account entitlement.
+
+## SuaraBM — preferred BM browser route
+
+Read [suarabm.md](suarabm.md). Open the app, hand Google login to the user if needed, inspect available voices, then generate/export when authorized. No local key or API adapter is required. Live generation has not been tested.
