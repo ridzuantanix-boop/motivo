@@ -26,7 +26,7 @@ Use MOTIVO for this project. Run local checks, but do not generate a video yet.
 
 Use this explicit instruction in Codex, Antigravity, Claude Code, or another agent with file editing and terminal access. This is a manual project-local workflow; automatic skill discovery and tool permissions vary. Only the local commands have been validated here, not every agent product.
 
-After setup, say **“Buka MOTIVO dan bimbing aku buat video pertama. Aku baru mula.”** The agent should offer relevant visual and voice choices rather than stop at “installed”. Read [keys and voice routes](PROVIDERS.md) for Nexabot, manual Google AI Studio and optional Google API narration. You can begin without any provider key.
+After setup, say **“Buka MOTIVO dan bimbing aku buat video pertama. Aku baru mula.”** The agent should offer relevant visual and voice choices rather than stop at “installed”. Read [keys and voice routes](PROVIDERS.md) for Nexabot, manual Google AI Studio and optional Google API narration. For generated AI clips, the agent must ask you to configure Nexabot locally. [Register (Pawarna referral)](https://nexabot.id/r/1391875), then get an API key. Supplied-media/local graphics work without that key. Plan generated scenes in 15-second clips and agree the hook, script, shotlist, audio and assets before production.
 
 ## 3. Supply a brief and assets
 

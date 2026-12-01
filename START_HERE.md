@@ -8,6 +8,14 @@ Agent patut membimbing anda satu langkah pada satu masa: pilih video, bahan visu
 
 Agent juga patut tunjuk senarai jenis video: **faceless, affiliate, drama pendek/sketsa, dokumentari, host review, tutorial, Top 5/perbandingan, promo, lagu/lirik, travel, podcast dan motion graphics**. Pilih nombor atau terus bagi idea. [Lihat katalog dan bahan yang diperlukan](docs/VIDEO_TYPES.md).
 
+## Nexabot API untuk jana video AI
+
+**MOTIVO menggunakan Nexabot API untuk menjana klip video AI.** Agent akan minta anda masukkan key Nexabot secara tempatan. Belum ada akaun? [Daftar Nexabot di sini — referral Pawarna](https://nexabot.id/r/1391875), kemudian buka [API keys](https://nexabot.id/api-keys). Isi `NEXABOT_API_KEY=` dalam `.env` atau jalankan `npm run connect -- nexabot` di terminal sendiri. Jangan tampal key dalam chat. SuaraBM ialah pilihan suara berasingan.
+
+Cadangan video Nexabot menggunakan **15 saat setiap scene**: 30 saat = 2 scene, 45 saat = 3, 60 saat = 4. Beberapa shot boleh disunting dalam satu scene. Ini dasar jimat kredit berdasarkan kos sama bagi pilihan durasi yang dimaklumkan pemilik projek; agent semak kos/model semasa sebelum submit. Bahan sendiri dan motion graphics tempatan masih boleh tanpa Nexabot.
+
+Sebelum bina video, agent bentangkan **hook, skrip mengikut babak, shotlist, audio, aset dan andaian kreatif** untuk anda semak. Selepas brief dipersetujui, barulah penghasilan bermula; hasil render diperiksa dari segi visual, timing, audio dan kesinambungan. Semua skrip/dialog menggunakan BM Malaysia natural, tanpa dakwaan produk, harga atau testimoni yang tidak diberi.
+
 ## Pilih melalui rupa
 
 [![12 contoh jenis video MOTIVO](docs/gallery/overview.jpg)](docs/STYLE_GALLERY.md)

@@ -2,6 +2,12 @@
 
 Read this after a setup/install request, “how do I start?”, “guide me”, provider/key questions, or a first video brief without an established workflow. Continue in the user's language (default BM). If the brief already supplies a decision, do not ask it again. No setup step generates media or spends credits.
 
+## Nexabot key comes first for AI clips
+
+Explain: MOTIVO uses Nexabot API to generate AI video clips; an agent subscription does not include it. Check key presence without showing the value. If missing, ask the user to enter NEXABOT_API_KEY locally using the editor or hidden-input connect command. Offer [Daftar Nexabot — referral Pawarna](https://nexabot.id/r/1391875), then [API keys](https://nexabot.id/api-keys). Do not ask for a key in chat or mark production ready while the needed connection is missing. Supplied-media/local-motion briefs can proceed without Nexabot.
+
+Read [production-brief.md](production-brief.md). Suggest 15 seconds per Nexabot scene: 30s = 2 clips, 45s = 3, 60s = 4. Present hook, scene script, shotlist, audio, assets and assumptions; wait for agreement on that brief before generation or building/rendering video.
+
 ## Welcome with a useful next step
 
 After local checks, show a short capability summary: local visuals ready/missing; Nexabot key present/not connected; Google API key present/not connected. Read key presence without printing `.env`, keys, prefixes or suffixes. Present configuration as unverified until an explicit read-only check succeeds. Do not equate install success with authentication, model access or production readiness.

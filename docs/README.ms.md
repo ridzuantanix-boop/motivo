@@ -50,9 +50,9 @@ Onboarding kini menunjukkan [12 jenis video](VIDEO_TYPES.md), termasuk drama pen
 
 **Pilih melalui contoh adegan:** [galeri 12 jenis video](STYLE_GALLERY.md) menunjukkan rupa yang terus dikenali: watak drama, host review, demo produk dan studio podcast. Ada penerangan ringkas tentang apa yang dilihat/didengar dalam video. Gambar dijana AI, bukan klip siap. Contoh: “Aku nak drama komedi keluarga macam nombor 3.”
 
-## API pilihan
+## Nexabot API untuk jana klip AI
 
-Tanpa API, guna gambar, klip, suara dan muzik anda sendiri atau bina motion graphics. Nexabot hanya diperlukan jika memilih penjanaan aset melaluinya. Isi key sendiri dalam `.env`, semak dokumentasi provider terkini dan tetapkan bajet. Jangan upload `.env` atau media peribadi.
+Tanpa API, guna gambar, klip, suara dan muzik anda sendiri atau bina motion graphics. Laluan utama jana klip AI memerlukan Nexabot API: [daftar di sini — referral Pawarna](https://nexabot.id/r/1391875). Agent mesti minta key secara tempatan jika belum ada. Rancang 15 saat setiap scene, bentangkan hook/skrip/shotlist/audio/aset dan tunggu brief dipersetujui sebelum penghasilan. Isi key sendiri dalam `.env`, semak dokumentasi provider terkini dan tetapkan bajet. Jangan upload `.env` atau media peribadi.
 
 Kod diberi percuma dengan lesen MIT. Lesen aset, dependencies dan penggunaan provider berasingan. Tiada jaminan monetisasi, pendapatan atau rakaman AI yang sempurna realistik. Semakan agent tidak sama dengan semakan manusia.
 

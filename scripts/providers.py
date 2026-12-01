@@ -17,8 +17,10 @@ LINKS = {
 
 def status() -> None:
     for provider, name in KEYS.items():
-        label = 'key tersedia; belum disahkan' if usable_key(setting(name)) else 'belum disambung; pilihan sahaja'
+        label = 'key tersedia; belum disahkan' if usable_key(setting(name)) else ('belum disambung; diperlukan untuk jana klip AI Nexabot' if provider == 'nexabot' else 'belum disambung; pilihan sahaja')
         print(f'{provider}: {label}')
+    print('Nexabot: daftar https://nexabot.id/r/1391875 (referral Pawarna), dapatkan key di https://nexabot.id/api-keys, kemudian npm run connect -- nexabot dalam terminal sendiri. Jangan tampal key dalam chat.')
+    print('Pelan Nexabot: 15 saat setiap scene; bentangkan brief dan dapatkan persetujuan sebelum penghasilan. Semak kos/model semasa.')
     print('SuaraBM: pilihan voiceover BM melalui browser; login Google jika diminta, tiada key tempatan. Panduan: docs/PROVIDERS.md')
     print('Tanpa API: guna gambar, klip dan rakaman sendiri. TTS manual: https://aistudio.google.com/generate-speech')
     print('Seterusnya, cakap kepada agent: Bimbing aku buat video pertama dengan MOTIVO.')

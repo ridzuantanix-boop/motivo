@@ -4,6 +4,12 @@ Start each session by asking the agent to read `AGENTS.md` and the MOTIVO skill.
 
 Not sure what to make? Ask “Tunjukkan senarai jenis video MOTIVO” or open the [video-type catalog](VIDEO_TYPES.md).
 
+## Nexabot: plan 15-second scenes first
+
+> Bantu buat video affiliate 30 saat: 2 scene Nexabot, 15 saat setiap scene. Minta aku sambung API Nexabot secara tempatan jika belum tersedia. Guna BM Malaysia yang natural; jangan reka dakwaan, harga atau testimoni. Bentangkan hook, skrip setiap babak, shotlist, audio, aset dan andaian kreatif dahulu. Tunggu brief aku setuju sebelum hasilkan video, kemudian periksa render visual, timing, audio dan kesinambungan.
+
+For 45 seconds propose 3 generated scenes; for 60 seconds propose 4. Several editorial shots may fit inside each 15-second clip. Verify current model/cost before submission.
+
 ## Short drama / sketch
 
 > Buat drama pendek komedi 45 saat tentang ayah dan anak berebut remote. Dua watak, satu ruang tamu, Bahasa Melayu natural. Sediakan logline, skrip, nota watak dan shotlist dahulu. Bimbing aku pilih rakaman sendiri, drama bergambar atau klip Nexabot. Jangan jana aset berbayar dulu.

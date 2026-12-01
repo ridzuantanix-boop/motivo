@@ -14,6 +14,6 @@ Extract contact sheets for every clip, then inspect suspicious intervals frame-b
 
 For Malay productions retain the supplied modest-dress rules, including background people. For narration retain natural voice guidance; use provided audio without requiring an API.
 
-Reject obvious morphing, extra limbs, product/logo mutation, identity drift, impossible mechanics, slipping feet, robotic speech and broken lip-sync. Re-generate only the affected short interval if authorized, inspect the join, or substitute a real asset/simpler shot. Record attempts and cost; do not spend beyond the agreed cap. Never report “100% real.”
+Reject obvious morphing, extra limbs, product/logo mutation, identity drift, impossible mechanics, slipping feet, robotic speech and broken lip-sync. Try trim/cutaway or a real asset first. For authorized Nexabot regeneration, request a planned 15-second replacement clip and use the needed interval; shorter requests are not assumed cheaper. Inspect the join. Follow production-brief.md for the agreed clip budget. Record attempts and cost; do not spend beyond the agreed cap. Never report “100% real.”
 
 The inherited Nexabot settings are historical starter guidance, not a promise of current endpoint/model availability or cost. Verify with current official provider documentation and read-only account checks before a paid request. No credentials or provider access are bundled with MOTIVO.

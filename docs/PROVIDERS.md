@@ -24,6 +24,8 @@ Tidak perlu key SuaraBM dalam `.env`. Akses, kuota dan pilihan suara perlu disem
 
 ## Nexabot
 
+**Diperlukan untuk jana klip video AI melalui Nexabot.** Belum ada akaun? [Daftar Nexabot — referral Pawarna](https://nexabot.id/r/1391875). Agent akan minta anda masukkan key secara tempatan, bukan dalam chat. Rancang 15 saat bagi setiap scene/permintaan klip; semak model dan kos sebenar sebelum submit. Bentangkan brief dan dapatkan persetujuan sebelum penghasilan.
+
 1. Buka [API keys Nexabot](https://nexabot.id/api-keys) dan login sendiri. Salin key daripada akaun anda. Halaman mungkin perlu login sebelum kawalan key muncul.
 2. Beritahu agent “Buka `.env` dan tunjuk baris Nexabot tanpa memaparkan key.” Tampal selepas `NEXABOT_API_KEY=` dan save. Alternatif: `npm run connect -- nexabot` dalam terminal anda sendiri untuk input tersembunyi.
 3. Minta “semak sambungan sahaja”. Agent menggunakan `npm run provider:check -- nexabot`, bukan submit video.

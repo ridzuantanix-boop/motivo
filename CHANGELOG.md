@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Clarified Nexabot API onboarding with Pawarna referral signup, local key entry, 15-second scene planning and current-cost verification.
+- Required natural Malaysian BM and agreement on hook, scene script, shotlist, audio, assets and creative assumptions before production; inspect actual rendered continuity, timing and audio. Removed short paid-clip repair advice.
+
 - Added SuaraBM as the preferred BM voiceover selection, with browser access, user Google login handoff, available voice selection and audio export guidance. No local API key required; live generation remains untested.
 
 

@@ -9,6 +9,8 @@ description: Aliran kerja lengkap menghasilkan video 60 saat (1080p) berbahasa M
 
 Panduan langkah demi langkah untuk menghasilkan video sinematik `1920×1080`, `30 fps`, `60 saat` terus daripada arahan pengguna.
 
+Baca `.agents/skills/motivo/references/production-brief.md` dahulu. Bentangkan hook, skrip babak, shotlist, audio, aset dan andaian; tunggu brief dipersetujui sebelum penghasilan. Guna BM Malaysia natural dan klip Nexabot 15 saat setiap scene. Jika belum ada akaun, beri https://nexabot.id/r/1391875 (referral Pawarna); minta key melalui `.env`/input tersembunyi, bukan chat.
+
 ## 0. Semakan Awal (Pre-flight)
 
 1. Semak fail `.env` dalam akar projek: pastikan `NEXABOT_API_KEY=nxb_...` wujud dan bukan nilai contoh.
@@ -65,7 +67,7 @@ Panduan langkah demi langkah untuk menghasilkan video sinematik `1920×1080`, `3
    ffmpeg -y -i public/assets/<projek>/clip1.mp4 -vf "fps=1/2.5,scale=640:-1,tile=3x2" -frames:v 1 audit_clip1.jpg -loglevel error
    ```
    - Semak jika ada objek bertukar pelik (*morphing*) atau individu berpakaian mendedahkan aurat.
-   - Jika hanya satu sub-shot bermasalah, jana klip single-shot pendek (`duration: 6`) untuk sub-shot itu sahaja dan cantum dengan `ffmpeg` (`trim`, `setpts=PTS-STARTPTS`, `fps=24`, `scale=1920:1080`, `concat`).
+   - Jika hanya satu sub-shot bermasalah, cuba trim/cutaway dahulu; jika perlu penjanaan semula, rancang klip ganti 15 saat (`duration: 15`, jika disokong model semasa) dan gunakan bahagian yang diperlukan dan cantum dengan `ffmpeg` (`trim`, `setpts=PTS-STARTPTS`, `fps=24`, `scale=1920:1080`, `concat`).
 2. **Kesan Masa Sebenar Audio:**
    - Jalankan `silencedetect` dan dengar audio sebenar sebelum menetapkan `startSec` / `endSec` sarikata dan sempadan `PENANG_SUBSHOTS` / babak (`select='gt(scene,0.28)',showinfo`).
    - Pastikan teks sarikata ringkas (1–2 baris) dan bertukar tepat mengikut jeda suara atau lirik lagu.

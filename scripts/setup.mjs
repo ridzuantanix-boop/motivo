@@ -20,12 +20,15 @@ for (const [label, name] of [['Nexabot', 'NEXABOT_API_KEY'], ['Google API narrat
   const line = envLines.find(x => x.trim().startsWith(`${name}=`));
   const key = (process.env[name] || line?.slice(line.indexOf('=') + 1) || '').trim().replace(/^["']|["']$/g, '');
   const configured = Boolean(key) && !/letak|gantikan|your_key|your_actual_key|xxxxxxxx|paste_here/i.test(key);
-  console.log(`${label}: ${configured ? 'key present (not authenticated)' : 'optional; not connected'}`);
+  console.log(`${label}: ${configured ? 'key present (not authenticated)' : (name === 'NEXABOT_API_KEY' ? 'REQUIRED for Nexabot AI clips; not connected' : 'optional; not connected')}`);
 }
 if (!existsSync('node_modules/remotion')) {console.log('Install dependencies with npm install (npm.cmd on Windows).'); failed = true;}
 console.log(failed ? 'Resolve required prerequisites before production.' : 'Local graphics ready. Run npm run studio. Install missing media tools before media production. No API calls made.');
 console.log('\nBaru mula? Cakap kepada agent: "Buka MOTIVO dan bimbing aku buat video pertama. Aku baru mula."');
 console.log('Panduan: START_HERE.md | Provider dan suara: docs/PROVIDERS.md');
+console.log('Jana klip AI memerlukan Nexabot API. Daftar: https://nexabot.id/r/1391875 (referral Pawarna). API keys: https://nexabot.id/api-keys');
+console.log('Minta pengguna isi NEXABOT_API_KEY dalam .env atau npm run connect -- nexabot di terminal sendiri. Jangan tampal key dalam chat.');
+console.log('Cadangkan 15 saat setiap scene Nexabot; bentangkan hook, skrip, shotlist, audio dan aset untuk persetujuan sebelum penghasilan.');
 console.log('SuaraBM: cadangan voiceover BM. Minta agent buka browser dan bimbing login Google jika perlu. Panduan: docs/PROVIDERS.md');
 console.log('Google AI Studio manual tidak memerlukan API key dalam MOTIVO. Jangan tampal key dalam chat.');
 process.exitCode = failed ? 1 : 0;

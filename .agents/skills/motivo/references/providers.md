@@ -6,6 +6,8 @@ Use supplied images, video, recordings and licensed music, or original code-base
 
 ## Nexabot — visuals, host audio or narration
 
+AI video generation through Nexabot requires the user's own API key. If they do not have an account, offer [Register with Nexabot — Pawarna referral](https://nexabot.id/r/1391875). Plan 15-second clips and agree the brief first; read [production-brief.md](production-brief.md).
+
 1. Open [Nexabot API keys](https://nexabot.id/api-keys), sign in, and create/copy the account's key. Account/key creation remains with the user. Credits/plans and API access differ from the web product; consult the current dashboard, not old price examples.
 2. Offer the user `npm run connect -- nexabot` in their own interactive terminal (hidden input), or open local `.env` in their editor and identify the `NEXABOT_API_KEY=` line without showing its contents. If Python is unavailable, use the editor route.
 3. With read-only checking authorized, `npm run provider:check -- nexabot` calls the credit endpoint without generating media. Never print the provider's full response or any key.
