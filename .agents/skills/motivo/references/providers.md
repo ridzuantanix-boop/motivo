@@ -13,6 +13,8 @@ AI video generation through Nexabot requires the user's own API key. If they do 
 3. With read-only checking authorized, `npm run provider:check -- nexabot` calls the credit endpoint without generating media. Never print the provider's full response or any key.
 4. Verify [current API docs](https://nexabot.id/api-docs) before generation. The older starter note is preserved as a reference, not an authoritative current contract. Show a concrete plan, credit budget if verifiable, and get generation authorization if not already supplied. No real generation is part of onboarding.
 
+Before a generated image/video is used, follow [nexabot-watermark.md](nexabot-watermark.md): raw download, Nexabot Watermark Remover where needed, result inspection, then clean asset path. The remover API is not implemented in the bundled client; verify the actual dashboard/docs or use the browser/manual route.
+
 If the API pages require login, tell the user exactly that. Do not invent where a hidden dashboard control is located. A key saved locally is not an authenticated account. Follow the realism gate for generated video; preserve original host speech.
 
 ## Google AI Studio — manual audio, no API key in MOTIVO

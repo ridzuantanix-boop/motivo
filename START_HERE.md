@@ -16,6 +16,8 @@ Cadangan video Nexabot menggunakan **15 saat setiap scene**: 30 saat = 2 scene, 
 
 Sebelum bina video, agent bentangkan **hook, skrip mengikut babak, shotlist, audio, aset dan andaian kreatif** untuk anda semak. Selepas brief dipersetujui, barulah penghasilan bermula; hasil render diperiksa dari segi visual, timing, audio dan kesinambungan. Semua skrip/dialog menggunakan BM Malaysia natural, tanpa dakwaan produk, harga atau testimoni yang tidak diberi.
 
+**Aset Nexabot:** agent periksa gambar/video, gunakan fungsi **Watermark Remover Nexabot** jika berwatermark, kemudian periksa hasil sebelum digunakan. Fail asal disimpan berasingan; komposisi menggunakan fail bersih. Jika remover perlu login atau langkah manual, agent bimbing anda. Kos removal dikira dalam bajet; integrasi API remover belum disahkan.
+
 ## Pilih melalui rupa
 
 [![12 contoh jenis video MOTIVO](docs/gallery/overview.jpg)](docs/STYLE_GALLERY.md)

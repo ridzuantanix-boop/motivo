@@ -60,6 +60,10 @@ Baca `.agents/skills/motivo/references/production-brief.md` dahulu. Bentangkan h
      ffmpeg -y -i raw.wav -af "loudnorm=I=-16:TP=-1.5:LRA=11" -ar 44100 -ac 2 -b:a 192k public/assets/<projek>/voiceover.mp3
      ```
 
+## 2A. Buang watermark sebelum guna aset
+
+Baca `.agents/skills/motivo/references/nexabot-watermark.md`. Semua gambar/video Nexabot perlu diperiksa dan melalui Watermark Remover Nexabot jika berwatermark, sebelum dijadikan input i2v atau digunakan dalam komposisi. Simpan raw dan clean berasingan; periksa hasil sebenar termasuk audio host. Endpoint remover belum disahkan dalam client ini: semak dashboard/docs, atau gunakan browser/manual. Jangan terus guna fail asal jika removal gagal.
+
 ## 3. Audit Visual, Aurat & Penyelarasan Masa (Wajib Sebelum Render)
 
 1. **Audit Visual (`ffmpeg`):** Ekstrak *contact sheet* `2x2` atau `3x2` bagi setiap klip MP4:

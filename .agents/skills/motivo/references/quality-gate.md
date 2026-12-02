@@ -11,6 +11,7 @@ Record results in `projects/<slug>/review.md`: pass, fail, or unverified, with e
 | Text purpose & exit | Each title has exact copy, a content purpose and finite in/out; before/on/after frames prove the cue disappears; captions/lyrics/diagram labels only where needed |
 | Timing | Frame arithmetic matches runtime; transitions accounted for; no unexplained frozen tails |
 | Media | Realism gate passed for generated clips; correct crop, no stretched assets or missing sources |
+| Nexabot watermark | Raw and clean asset paths recorded; watermark absent in inspected image/video; removal artifacts and retained host audio checked. Fail/unverified assets excluded from compositions and generation inputs; see nexabot-watermark.md |
 | Sound | Speech listened to, captions aligned, music balanced; intentional silence documented |
 | Technical | Typecheck + bundle pass; ffprobe confirms intended dimensions/fps/duration and required audio stream |
 | Rights & truth | Asset provenance recorded; claims supported; affiliate relationship/disclosure supplied where applicable |

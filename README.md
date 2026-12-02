@@ -34,6 +34,8 @@ Do not generate media, spend API credits or publish anything yet.
 
 **AI video generation requires your Nexabot API key.** [Register with Nexabot (Pawarna referral)](https://nexabot.id/r/1391875), then get your key from [API keys](https://nexabot.id/api-keys). The agent guides local `.env` entry or hidden-input `npm run connect -- nexabot`; never paste keys into chat. Supplied footage and local motion graphics can run without this API.
 
+**Nexabot asset cleanup:** inspect every generated image/video and use Nexabot Watermark Remover when needed before generation inputs or editing. Preserve originals, verify the cleaned result (including host audio), and use clean paths only. Remover API support is unverified; agents use confirmed dashboard controls/browser guidance. Include removal costs in the agreed budget.
+
 Plan Nexabot scenes at **15 seconds per generated clip**: 30s = 2, 45s = 3, 60s = 4. This credit-saving policy follows the project owner's same-cost duration guidance; verify current model limits and cost before submission. The agent presents the hook, scene script, shotlist, audio, assets and creative assumptions for agreement before production, then inspects the rendered visuals, timing, audio and continuity. [Production policy](.agents/skills/motivo/references/production-brief.md).
 
 Already installed? Say **“Buka MOTIVO dan bimbing aku buat video pertama. Aku baru mula.”** The agent should guide your video idea, visual sources and voice choice one step at a time. It should help configure only the provider you choose, then prepare a usable first brief. [Beginner guide](START_HERE.md).

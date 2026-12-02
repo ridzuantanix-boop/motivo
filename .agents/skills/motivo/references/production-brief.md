@@ -16,6 +16,10 @@ Sebelum bina video, bentangkan hook, skrip mengikut babak, shotlist, audio dan a
 - Untuk kecacatan klip, cuba trim, cutaway atau aset sedia ada dahulu. Jika perlu jana semula, rancang klip ganti 15 saat dengan kesinambungan yang diperlukan dan gunakan bahagian terbaik; elakkan cadangan regen 5–6 saat atas andaian ia lebih murah. Kekal dalam bajet yang dipersetujui.
 - Audio TTS dan muzik mempunyai durasi sendiri; dasar klip 15 saat tidak memotong narasi/lagu secara paksa. Bahan sendiri dan motion graphics tempatan tidak memerlukan Nexabot API.
 
+## Aset Nexabot mesti bersih sebelum digunakan
+
+Ikut [nexabot-watermark.md](nexabot-watermark.md) bagi gambar dan video, termasuk imej input i2v. Simpan fail asal, gunakan Watermark Remover Nexabot jika ada watermark, periksa hasil dan gunakan fail bersih sahaja. Masukkan kos tambahan dalam bajet brief; jangan andaikan penjanaan klip sudah merangkumi removal.
+
 ## Bentangkan sebelum penghasilan
 
 Tunjuk satu brief ringkas yang boleh disemak: hook; jadual scene dengan masa, skrip/dialog, shotlist dan teks skrin (atau `none`); pelan audio; aset tersedia/perlu dijana; andaian kreatif; bilangan klip 15 saat dan anggaran kredit jika boleh disahkan. Dapatkan persetujuan pada brief ini sebelum jana aset atau bina/render video. Persetujuan brief yang jelas dalam sesi kekal terpakai; jangan minta semula jika tiada perubahan besar. Setup dan persediaan brief boleh diteruskan tanpa penjanaan.

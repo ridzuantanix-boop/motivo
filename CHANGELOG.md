@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a mandatory Nexabot asset cleanup gate: inspect, remove watermarks via Nexabot where needed, verify clean images/videos and preserve originals/audio. Documented browser/manual fallback and removal budgeting; no unverified API endpoint added.
+
 - Clarified Nexabot API onboarding with Pawarna referral signup, local key entry, 15-second scene planning and current-cost verification.
 - Required natural Malaysian BM and agreement on hook, scene script, shotlist, audio, assets and creative assumptions before production; inspect actual rendered continuity, timing and audio. Removed short paid-clip repair advice.
 

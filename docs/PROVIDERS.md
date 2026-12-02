@@ -11,6 +11,12 @@ Mula dengan [START_HERE](../START_HERE.md) dan minta agent membimbing anda. Anda
 | Nexabot | `NEXABOT_API_KEY` | Simpan key sendiri; pastikan akses/kredit API |
 | Tanpa suara | Tiada | Nyatakan video sengaja tanpa narasi |
 
+## Watermark gambar dan video Nexabot
+
+Sebelum digunakan (termasuk sebagai imej rujukan i2v), agent periksa aset dan gunakan **Watermark Remover** dalam Nexabot jika ada watermark. Fail asal disimpan di `public/assets/<projek>/raw/`; hasil bersih di `clean/`. Agent periksa watermark, artifak, durasi dan audio sebelum menggunakan hasil. Jika fail asal sudah bersih, tidak perlu job removal tambahan.
+
+Kontrak API remover belum disahkan: agent semak dashboard/docs semasa, atau buka browser dan bimbing login serta langkah manual jika diperlukan. Jika removal gagal, aset tidak digunakan diam-diam. Kos removal mesti termasuk dalam bajet yang dipersetujui. [Aliran kerja agent](../.agents/skills/motivo/references/nexabot-watermark.md).
+
 ## SuaraBM — pilihan utama voiceover BM
 
 Cakap: **“Guna SuaraBM untuk voiceover. Buka browser dan bimbing aku.”**
