@@ -16,7 +16,7 @@ Cadangan video Nexabot menggunakan **15 saat setiap scene**: 30 saat = 2 scene, 
 
 Sebelum bina video, agent bentangkan **hook, skrip mengikut babak, shotlist, audio, aset dan andaian kreatif** untuk anda semak. Selepas brief dipersetujui, barulah penghasilan bermula; hasil render diperiksa dari segi visual, timing, audio dan kesinambungan. Semua skrip/dialog menggunakan BM Malaysia natural, tanpa dakwaan produk, harga atau testimoni yang tidak diberi.
 
-**Aset Nexabot:** agent periksa gambar/video, gunakan fungsi **Watermark Remover Nexabot** jika berwatermark, kemudian periksa hasil sebelum digunakan. Fail asal disimpan berasingan; komposisi menggunakan fail bersih. Jika remover perlu login atau langkah manual, agent bimbing anda. Kos removal dikira dalam bajet; integrasi API remover belum disahkan.
+**Aset Nexabot:** agent periksa gambar/video, gunakan tool cleanup tempatan jika berwatermark (Watermark Remover Nexabot sebagai fallback), kemudian periksa hasil sebelum digunakan. Fail asal disimpan berasingan; komposisi menggunakan fail bersih. Jika remover perlu login atau langkah manual, agent bimbing anda. Kos removal dikira dalam bajet; integrasi API remover belum disahkan.
 
 ## Pilih melalui rupa
 
@@ -60,3 +60,7 @@ GEMINI_API_KEY=
 Cara input tersembunyi: jalankan `npm run connect -- nexabot` atau `npm run connect -- google` dalam terminal interaktif anda sendiri (Windows: `npm.cmd`). Key tidak dipaparkan. Perlu Python 3.10+; jika tiada, guna editor.
 
 Menyimpan key tidak menjana video/audio. Minta “semak sambungan sahaja” untuk semakan baca sahaja. Beritahu idea video bila anda sedia. [Panduan provider](docs/PROVIDERS.md)
+
+## Local watermark cleanup
+
+Tool tempatan kini tersedia: `python scripts/watermark_cleanup.py --help`. Agent pilih kawasan watermark daripada frame sebenar, hasilkan calon tanpa API/browser dan semak before/after. Ini interpolasi FFmpeg, bukan pemulihan AI; hasil mungkin lembut dan perlu semakan visual. [Panduan dan batasan](docs/LOCAL_WATERMARK_CLEANUP.md). Nexabot remover kekal fallback, bukan satu-satunya laluan.

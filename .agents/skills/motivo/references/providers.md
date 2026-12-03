@@ -13,7 +13,7 @@ AI video generation through Nexabot requires the user's own API key. If they do 
 3. With read-only checking authorized, `npm run provider:check -- nexabot` calls the credit endpoint without generating media. Never print the provider's full response or any key.
 4. Verify [current API docs](https://nexabot.id/api-docs) before generation. The older starter note is preserved as a reference, not an authoritative current contract. Show a concrete plan, credit budget if verifiable, and get generation authorization if not already supplied. No real generation is part of onboarding.
 
-Before a generated image/video is used, follow [nexabot-watermark.md](nexabot-watermark.md): raw download, Nexabot Watermark Remover where needed, result inspection, then clean asset path. The remover API is not implemented in the bundled client; verify the actual dashboard/docs or use the browser/manual route.
+Before a generated image/video is used, follow [nexabot-watermark.md](nexabot-watermark.md): raw download, local cleanup candidate where needed (browser remover fallback), result inspection, then clean asset path. The remover API is not implemented in the bundled client; verify the actual dashboard/docs or use the browser/manual route.
 
 If the API pages require login, tell the user exactly that. Do not invent where a hidden dashboard control is located. A key saved locally is not an authenticated account. Follow the realism gate for generated video; preserve original host speech.
 
@@ -52,3 +52,5 @@ Official references: [speech generation](https://ai.google.dev/gemini-api/docs/s
 ## SuaraBM — preferred BM browser route
 
 Read [suarabm.md](suarabm.md). Open the app, hand Google login to the user if needed, inspect available voices, then generate/export when authorized. No local key or API adapter is required. Live generation has not been tested.
+
+Local watermark cleanup: follow `.agents/skills/motivo/references/nexabot-watermark.md` and `docs/LOCAL_WATERMARK_CLEANUP.md`. The FFmpeg tool requires an inspected region and visual approval of its candidate; no browser login or API credits are needed.

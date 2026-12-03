@@ -62,7 +62,7 @@ Baca `.agents/skills/motivo/references/production-brief.md` dahulu. Bentangkan h
 
 ## 2A. Buang watermark sebelum guna aset
 
-Baca `.agents/skills/motivo/references/nexabot-watermark.md`. Semua gambar/video Nexabot perlu diperiksa dan melalui Watermark Remover Nexabot jika berwatermark, sebelum dijadikan input i2v atau digunakan dalam komposisi. Simpan raw dan clean berasingan; periksa hasil sebenar termasuk audio host. Endpoint remover belum disahkan dalam client ini: semak dashboard/docs, atau gunakan browser/manual. Jangan terus guna fail asal jika removal gagal.
+Baca `.agents/skills/motivo/references/nexabot-watermark.md`. Semua gambar/video Nexabot perlu diperiksa dan melalui cleanup tempatan jika berwatermark (remover Nexabot sebagai fallback), sebelum dijadikan input i2v atau digunakan dalam komposisi. Simpan raw dan clean berasingan; periksa hasil sebenar termasuk audio host. Endpoint remover belum disahkan dalam client ini: semak dashboard/docs, atau gunakan browser/manual. Jangan terus guna fail asal jika removal gagal.
 
 ## 3. Audit Visual, Aurat & Penyelarasan Masa (Wajib Sebelum Render)
 
@@ -85,3 +85,5 @@ Baca `.agents/skills/motivo/references/nexabot-watermark.md`. Semua gambar/video
    npx.cmd remotion render src/index.ts <CompositionId> out/<output>.mp4 --codec=h264 --crf=18 --overwrite
    ```
 3. **Pengesahan Output:** Semak dengan `ffprobe` (`1920×1080`, `30/1`, `duration ~60s`, kedua-dua aliran `video` + `audio` wujud) dan ekstrak 3–4 frame daripada MP4 siap untuk pastikan tiada pertindihan UI atau kecacatan visual sebelum menyerahkan hasil kepada pengguna.
+
+Local watermark cleanup: follow `.agents/skills/motivo/references/nexabot-watermark.md` and `docs/LOCAL_WATERMARK_CLEANUP.md`. The FFmpeg tool requires an inspected region and visual approval of its candidate; no browser login or API credits are needed.

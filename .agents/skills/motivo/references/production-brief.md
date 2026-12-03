@@ -18,10 +18,12 @@ Sebelum bina video, bentangkan hook, skrip mengikut babak, shotlist, audio dan a
 
 ## Aset Nexabot mesti bersih sebelum digunakan
 
-Ikut [nexabot-watermark.md](nexabot-watermark.md) bagi gambar dan video, termasuk imej input i2v. Simpan fail asal, gunakan Watermark Remover Nexabot jika ada watermark, periksa hasil dan gunakan fail bersih sahaja. Masukkan kos tambahan dalam bajet brief; jangan andaikan penjanaan klip sudah merangkumi removal.
+Ikut [nexabot-watermark.md](nexabot-watermark.md) bagi gambar dan video, termasuk imej input i2v. Simpan fail asal, gunakan calon cleanup tempatan jika ada watermark (remover Nexabot sebagai fallback), periksa hasil dan gunakan fail bersih sahaja. Masukkan kos tambahan dalam bajet brief; jangan andaikan penjanaan klip sudah merangkumi removal.
 
 ## Bentangkan sebelum penghasilan
 
 Tunjuk satu brief ringkas yang boleh disemak: hook; jadual scene dengan masa, skrip/dialog, shotlist dan teks skrin (atau `none`); pelan audio; aset tersedia/perlu dijana; andaian kreatif; bilangan klip 15 saat dan anggaran kredit jika boleh disahkan. Dapatkan persetujuan pada brief ini sebelum jana aset atau bina/render video. Persetujuan brief yang jelas dalam sesi kekal terpakai; jangan minta semula jika tiada perubahan besar. Setup dan persediaan brief boleh diteruskan tanpa penjanaan.
 
 Selepas render, periksa fail sebenar: visual dan teks, timing/potongan, audio/sebutan/lip-sync serta kesinambungan watak, pakaian, produk dan lokasi. Nyatakan jika semakan hanya frame statik atau audio tidak dapat didengar; jangan dakwa keseluruhan render sudah ditonton jika belum.
+
+Local watermark cleanup: follow `.agents/skills/motivo/references/nexabot-watermark.md` and `docs/LOCAL_WATERMARK_CLEANUP.md`. The FFmpeg tool requires an inspected region and visual approval of its candidate; no browser login or API credits are needed.

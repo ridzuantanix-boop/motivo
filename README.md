@@ -34,7 +34,7 @@ Do not generate media, spend API credits or publish anything yet.
 
 **AI video generation requires your Nexabot API key.** [Register with Nexabot (Pawarna referral)](https://nexabot.id/r/1391875), then get your key from [API keys](https://nexabot.id/api-keys). The agent guides local `.env` entry or hidden-input `npm run connect -- nexabot`; never paste keys into chat. Supplied footage and local motion graphics can run without this API.
 
-**Nexabot asset cleanup:** inspect every generated image/video and use Nexabot Watermark Remover when needed before generation inputs or editing. Preserve originals, verify the cleaned result (including host audio), and use clean paths only. Remover API support is unverified; agents use confirmed dashboard controls/browser guidance. Include removal costs in the agreed budget.
+**Nexabot asset cleanup:** inspect every generated image/video and use local watermark cleanup when needed before generation inputs or editing (Nexabot browser remover is a fallback). Preserve originals, verify the cleaned result (including host audio), and use clean paths only. Remover API support is unverified; agents use confirmed dashboard controls/browser guidance. Include removal costs in the agreed budget.
 
 Plan Nexabot scenes at **15 seconds per generated clip**: 30s = 2, 45s = 3, 60s = 4. This credit-saving policy follows the project owner's same-cost duration guidance; verify current model limits and cost before submission. The agent presents the hook, scene script, shotlist, audio, assets and creative assumptions for agreement before production, then inspects the rendered visuals, timing, audio and continuity. [Production policy](.agents/skills/motivo/references/production-brief.md).
 
@@ -170,3 +170,7 @@ Code is MIT licensed, **by Pawarna**. Dependencies retain their licenses; check 
 ## Release status
 
 **v0.4.1 replaces the abstract gallery with recognizable genre scenes and plain-language explanations.** The v0.4 clean visual-first default remains. Existing compositions using legacy overlay exports need the [migration steps](docs/CLEAN_STYLE.md). See the [validation record](docs/VALIDATION.md) and [changelog](CHANGELOG.md). Universal agent installation, live provider generation and end-to-end drama production remain unverified. Follow [SECURITY.md](SECURITY.md) when reporting sensitive issues.
+
+## Local watermark cleanup
+
+Tool tempatan kini tersedia: `python scripts/watermark_cleanup.py --help`. Agent pilih kawasan watermark daripada frame sebenar, hasilkan calon tanpa API/browser dan semak before/after. Ini interpolasi FFmpeg, bukan pemulihan AI; hasil mungkin lembut dan perlu semakan visual. [Panduan dan batasan](docs/LOCAL_WATERMARK_CLEANUP.md). Nexabot remover kekal fallback, bukan satu-satunya laluan.

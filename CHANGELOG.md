@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added offline explicit-region FFmpeg watermark cleanup for video/still images: dry-run default, original preservation, audio hash/duration checks and before/after review frames. Output is a candidate requiring visual review, not automatic restoration.
+
 - Added a mandatory Nexabot asset cleanup gate: inspect, remove watermarks via Nexabot where needed, verify clean images/videos and preserve originals/audio. Documented browser/manual fallback and removal budgeting; no unverified API endpoint added.
 
 - Clarified Nexabot API onboarding with Pawarna referral signup, local key entry, 15-second scene planning and current-cost verification.

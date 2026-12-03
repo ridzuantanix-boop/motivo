@@ -13,7 +13,7 @@ Mula dengan [START_HERE](../START_HERE.md) dan minta agent membimbing anda. Anda
 
 ## Watermark gambar dan video Nexabot
 
-Sebelum digunakan (termasuk sebagai imej rujukan i2v), agent periksa aset dan gunakan **Watermark Remover** dalam Nexabot jika ada watermark. Fail asal disimpan di `public/assets/<projek>/raw/`; hasil bersih di `clean/`. Agent periksa watermark, artifak, durasi dan audio sebelum menggunakan hasil. Jika fail asal sudah bersih, tidak perlu job removal tambahan.
+Sebelum digunakan (termasuk sebagai imej rujukan i2v), agent periksa aset dan gunakan tool cleanup tempatan jika ada watermark, dengan **Watermark Remover** Nexabot sebagai fallback. Fail asal disimpan di `public/assets/<projek>/raw/`; hasil bersih di `clean/`. Agent periksa watermark, artifak, durasi dan audio sebelum menggunakan hasil. Jika fail asal sudah bersih, tidak perlu job removal tambahan.
 
 Kontrak API remover belum disahkan: agent semak dashboard/docs semasa, atau buka browser dan bimbing login serta langkah manual jika diperlukan. Jika removal gagal, aset tidak digunakan diam-diam. Kos removal mesti termasuk dalam bajet yang dipersetujui. [Aliran kerja agent](../.agents/skills/motivo/references/nexabot-watermark.md).
 
@@ -59,3 +59,7 @@ Model dan suara boleh diubah dalam `.env` melalui `GEMINI_TTS_MODEL` dan `GEMINI
 `npm run providers` hanya membaca konfigurasi tempatan. Ia tidak memaparkan key dan tidak menghubungi provider. Key “tersedia” belum bermaksud “sudah disahkan”.
 
 Jika terminal tidak menemui `python`, minta agent semak Python 3.10+ dan gunakan `python3` mengikut persekitaran, atau terus gunakan laluan editor/manual. Masalah setup tidak patut memaksa anda membeli API.
+
+## Local watermark cleanup
+
+Tool tempatan kini tersedia: `python scripts/watermark_cleanup.py --help`. Agent pilih kawasan watermark daripada frame sebenar, hasilkan calon tanpa API/browser dan semak before/after. Ini interpolasi FFmpeg, bukan pemulihan AI; hasil mungkin lembut dan perlu semakan visual. [Panduan dan batasan](LOCAL_WATERMARK_CLEANUP.md). Nexabot remover kekal fallback, bukan satu-satunya laluan.
